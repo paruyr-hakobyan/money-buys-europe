@@ -1,0 +1,12 @@
+duckdb
+pandas
+pyarrow
+kaggle
+soccerdata
+rapidfuzz
+scikit-learn
+statsmodels
+numpy
+plotly
+pytest
+jupyter
