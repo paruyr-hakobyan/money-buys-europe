@@ -1,0 +1,5 @@
+data/raw
+*.duckdb
+.DS_Store
+.venv
+.ipynb_checkpoints
