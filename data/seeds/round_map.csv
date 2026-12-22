@@ -1,0 +1,21 @@
+raw_round,stage,leg
+group a,group,
+group b,group,
+group c,group,
+group d,group,
+group e,group,
+group f,group,
+group g,group,
+group h,group,
+group stage,league_phase,
+intermediate stage 1st leg,ko_playoff,1
+intermediate stage 2nd leg,ko_playoff,2
+last 16 1st leg,r16,1
+last 16 2nd leg,r16,2
+quarter-finals,qf,single
+quarter-finals 1st leg,qf,1
+quarter-finals 2nd leg,qf,2
+semi-finals,sf,single
+semi-finals 1st leg,sf,1
+semi-finals 2nd leg,sf,2
+final,final,single
